@@ -1,0 +1,470 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Стол Плюс — Мебельный магазин</title>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&family=Open+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/style.css">
+
+</head>
+<body>
+ 
+<!-- ===== HEADER ===== -->
+<header>
+  <div class="header-inner">
+    <div class="logo">
+      <div class="logo-icon">
+        <!-- Replace with real logo: <img src="logo.png" alt="Стол Плюс"> -->
+        <div class="logo-icon-placeholder">СП</div>
+      </div>
+      <div>
+        <div class="logo-text">СТОЛ ПЛЮС</div>
+        <span class="logo-sub">мебельный магазин</span>
+      </div>
+    </div>
+ 
+    <button class="catalog-btn">
+      <svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2">
+        <line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/>
+      </svg>
+      Каталог
+    </button>
+ 
+    <nav>
+      <a href="#">Доставка</a>
+      <a href="#" class="active">Способы оплаты</a>
+      <a href="#">Контакты</a>
+      <a href="#">Гарантии и возврат</a>
+      <a href="#">Политика конфиденциальности</a>
+    </nav>
+ 
+    <div class="header-cart">
+      <svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2">
+        <path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 01-8 0"/>
+      </svg>
+      Корзина
+    </div>
+  </div>
+</header>
+ 
+<!-- ===== HERO ===== -->
+<section class="hero">
+  <div class="hero-arrow hero-arrow-left">
+    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="15 18 9 12 15 6"/></svg>
+  </div>
+ 
+  <div class="hero-inner">
+    <div class="hero-left">
+      <h1 class="hero-title">Идеи, товары и услуги.<br>Все для красивого дома</h1>
+      <p class="hero-subtitle">У нас есть и готовые модели, и возможность сделать мебель на заказ по вашему собственному дизайну.</p>
+ 
+      <div class="hero-search">
+        <span class="hero-search-label">Найти товары</span>
+        <input type="text" placeholder="Поиск по: Товарам ↓">
+        <button class="hero-search-btn">
+          <svg viewBox="0 0 24 24"><path d="M21 21l-4.35-4.35M17 11A6 6 0 115 11a6 6 0 0112 0z" stroke="#fff" stroke-width="2.5" fill="none" stroke-linecap="round"/></svg>
+        </button>
+        <div class="hero-search-dropdown">
+          <a href="#"><strong>Товарам</strong></a>
+          <a href="#">Статьям</a>
+          <a href="#">Фото</a>
+        </div>
+      </div>
+    </div>
+ 
+    <div class="hero-right">
+      <!-- Replace src with actual chair image -->
+      <!-- <img class="hero-chair-img" src="chair.png" alt="Кресло"> -->
+      <div class="hero-chair-placeholder">
+        <img src="/870 1.png" alt="">
+      </div>
+ 
+      <!-- Product info card -->
+      <div class="hero-product-card">
+        <h4>Virtorya</h4>
+        <div class="cat">Кресло интерьерное</div>
+        <div style="display:flex; justify-content:space-between; align-items:center;">
+          <div class="color-dots">
+            <div class="color-dot active" style="background:#f5f0ea;"></div>
+            <div class="color-dot" style="background:#c0392b;"></div>
+            <div class="color-dot" style="background:#e8a87c;"></div>
+            <div class="color-dot" style="background:#555;"></div>
+          </div>
+          <div class="price">8&thinsp;900.00 руб</div>
+        </div>
+      </div>
+ 
+      <!-- Feature badges -->
+      <div class="hero-badge hero-badge-1">
+        <div class="badge-icon">
+          <svg viewBox="0 0 24 24"><path d="M12 2L15.09 8.26L22 9.27L17 14.14L18.18 21.02L12 17.77L5.82 21.02L7 14.14L2 9.27L8.91 8.26L12 2Z"/></svg>
+        </div>
+        <span>Итальянская<br>экокожа</span>
+      </div>
+ 
+      <div class="hero-badge hero-badge-2">
+        <div class="badge-icon">
+          <svg viewBox="0 0 24 24"><path d="M12 2L15.09 8.26L22 9.27L17 14.14L18.18 21.02L12 17.77L5.82 21.02L7 14.14L2 9.27L8.91 8.26L12 2Z"/></svg>
+        </div>
+        <span>Прочные<br>опорные ножки</span>
+      </div>
+    </div>
+  </div>
+ 
+  <div class="hero-arrow hero-arrow-right">
+    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="9 18 15 12 9 6"/></svg>
+  </div>
+</section>
+ 
+<!-- ===== POPULAR CATEGORIES ===== -->
+<section class="section" style="background:#fff;">
+  <div style="max-width:1200px; margin:0 auto;">
+    <h2 class="section-title">Популярные категории</h2>
+ 
+    <div class="cat-tabs">
+      <button class="cat-tab">Столы</button>
+      <button class="cat-tab">Стулья</button>
+      <button class="cat-tab active">Консоли</button>
+      <button class="cat-tab">Кресла</button>
+      <button class="cat-tab">Интерьерные диваны</button>
+      <button class="cat-tab">Распродажа</button>
+    </div>
+ 
+    <div class="products-grid">
+      <!-- Row 1 -->
+      <div class="product-card">
+        <div class="chair-img-wrapper">
+          <!-- <img class="product-card-img" src="stul-venecia.png" alt="Стул Венеция"> -->
+          <div class="product-card-img-placeholder"><img src="/4rxja2veeongo6g5n5gsux5x3q0iz7ac-transformed 2.png" alt=""></div>
+        </div>
+        <div class="product-card-name">Стул Венеция</div>
+        <div class="product-card-color">Белый</div>
+        <div class="product-card-price">11 990 руб</div>
+      </div>
+ 
+      <div class="product-card">
+        <div class="chair-img-wrapper">
+          <div class="product-card-img-placeholder"><img src="/4rxja2veeongo6g5n5gsux5x3q0iz7ac-transformed 2.png" alt=""></div>
+        </div>
+        <div class="product-card-name">Стул ALLY VBP-206</div>
+        <div class="product-card-color">Светло бежевый</div>
+        <div class="product-card-price">
+          11 990 руб
+          <span class="product-card-old-price">14 990 руб</span>
+        </div>
+      </div>
+ 
+      <div class="product-card">
+        <div class="chair-img-wrapper">
+          <div class="product-card-img-placeholder"><img src="/Венеция-1-transformed 1.png" alt=""></div>
+        </div>
+        <div class="product-card-name">Стул Рио</div>
+        <div class="product-card-color">Велюрово синий</div>
+        <div class="product-card-price">14 000 руб</div>
+      </div>
+ 
+      <div class="product-card">
+        <div class="chair-img-wrapper">
+          <div class="product-card-img-placeholder"><img src="/4rxja2veeongo6g5n5gsux5x3q0iz7ac-transformed 2.png" alt=""></div>
+        </div>
+        <div class="product-card-name">Стул Виктория</div>
+        <div class="product-card-color">Жёлтый</div>
+        <div class="product-card-price">8 500 руб</div>
+      </div>
+ 
+      <!-- Row 2 -->
+      <div class="product-card">
+        <div class="chair-img-wrapper">
+          <div class="product-card-img-placeholder"><img src="/4rxja2veeongo6g5n5gsux5x3q0iz7ac-transformed 2.png" alt=""></div>
+        </div>
+        <div class="product-card-name">Стул Венеция</div>
+        <div class="product-card-color">Белый</div>
+        <div class="product-card-price">11 990 руб</div>
+      </div>
+ 
+      <div class="product-card">
+        <div class="chair-img-wrapper">
+          <div class="product-card-img-placeholder"><img src="/4rxja2veeongo6g5n5gsux5x3q0iz7ac-transformed 2.png" alt=""></div>
+        </div>
+        <div class="product-card-name">Стул ALLY VBP-206</div>
+        <div class="product-card-color">Светло бежевый</div>
+        <div class="product-card-price">11 990 руб</div>
+      </div>
+ 
+      <div class="product-card">
+        <div class="chair-img-wrapper">
+          <div class="product-card-img-placeholder"><img src="/Венеция-1-transformed 1.png" alt=""></div>
+        </div>
+        <div class="product-card-name">Стул Рио</div>
+        <div class="product-card-color">Велюрово синий</div>
+        <div class="product-card-price">14 000 руб</div>
+      </div>
+ 
+      <div class="product-card">
+        <div class="chair-img-wrapper">
+          <div class="product-card-img-placeholder"><img src="/4rxja2veeongo6g5n5gsux5x3q0iz7ac-transformed 2.png" alt=""></div>
+        </div>
+        <div class="product-card-name">Стул Виктория</div>
+        <div class="product-card-color">Жёлтый</div>
+        <div class="product-card-price">8 500 руб</div>
+      </div>
+    </div>
+  </div>
+</section>
+ 
+<!-- ===== NEWS & OFFERS ===== -->
+<section class="news-section">
+  <div class="news-inner">
+    <h2 class="section-title">Новости и предложения</h2>
+ 
+    <div class="news-grid">
+      <!-- Hit card -->
+      <div class="hit-card">
+        <span class="hit-badge">Хит недели</span>
+        <div class="sofa-name">Диван Альмека</div>
+        <h3>Хит<br>недели</h3>
+        <div class="hit-color">Цвет: Синий аметист</div>
+        <div class="hit-price">
+          <span class="price">11 990 руб</span>
+          <span class="old">21 000 руб</span>
+        </div>
+        <button class="add-to-cart-btn">В корзину</button>
+        <!-- <img class="hit-card-img" src="sofa.jpg" alt="Диван"> -->
+        <div class="hit-card-img-placeholder"><img src="/4266915 1.png" alt=""></div>
+      </div>
+ 
+      <!-- Right news cards -->
+      <div class="news-right">
+        <div class="news-card-big">
+          <!-- <img src="news1.jpg" alt="Новинки в мире диванов"> -->
+          <div class="news-card-img-placeholder"> <img src="/Rectangle 89.png" alt=""></div>
+          <div class="overlay">
+            <p>Новинки в мире<br>диванов</p>
+          </div>
+        </div>
+        <div class="news-card-big">
+          <!-- <img src="news2.jpg" alt="Выбираем стол"> -->
+          <div class="news-card-img-placeholder" style="background: linear-gradient(135deg, #8B7355, #6B5535);">
+            <img src="/Rectangle 114.png" alt="">
+          </div>
+          <div class="overlay">
+            <p>Выбираем правильный<br>стол в месте</p>
+          </div>
+        </div>
+      </div>
+    </div>
+ 
+    <!-- 4 article cards -->
+    <div class="articles-row">
+      <div class="article-card">
+        <div class="article-card-placeholder" style="background: linear-gradient(135deg, #7a8a7a, #5a6a5a);"><img src="/Rectangle 90.png" alt=""></div>
+        <div class="art-overlay">
+          <div class="art-title">Правильные интерьерные кресла</div>
+          <div class="art-link">К статье →</div>
+        </div>
+      </div>
+      <div class="article-card">
+        <div class="article-card-placeholder" style="background: linear-gradient(135deg, #6a7a8a, #4a5a6a);"><img src="/Rectangle 115.png" alt=""></div>
+        <div class="art-overlay">
+          <div class="art-title">Не можете выбрать обеденный стол?</div>
+          <div class="art-link">К статье →</div>
+        </div>
+      </div>
+      <div class="article-card">
+        <div class="article-card-placeholder" style="background: linear-gradient(135deg, #5a6a7a, #3a4a5a);"><img src="/Rectangle 116.png" alt=""></div>
+        <div class="art-overlay">
+          <div class="art-title">Какие стулья часто покупают в прихожую</div>
+          <div class="art-link">К статье →</div>
+        </div>
+      </div>
+      <div class="article-card">
+        <div class="article-card-placeholder" style="background: linear-gradient(135deg, #7a7a8a, #5a5a6a);"><img src="/Rectangle 117.png" alt=""></div>
+        <div class="art-overlay">
+          <div class="art-title">Правильно и удобно выбираем кресло</div>
+          <div class="art-link">К статье →</div>
+        </div>
+      </div>
+    </div>
+ 
+    <!-- YouTube banner -->
+    <div class="youtube-banner">
+      <div class="yt-left">
+        <h3>Мы на You-tube</h3>
+        <p>Специально для вас мы создали канал с полезными и интересными роликами</p>
+        <button class="yt-watch-btn">Смотреть 🎬</button>
+      </div>
+      <svg class="yt-icon" viewBox="0 0 90 90" xmlns="http://www.w3.org/2000/svg">
+        <circle cx="45" cy="45" r="44" fill="white" opacity="0.95"/>
+        <path d="M45 5C23 5 5 23 5 45s18 40 40 40 40-18 40-40S67 5 45 5zm0 72C25.7 77 13 64.3 13 45S25.7 13 45 13s32 12.7 32 32-12.7 32-32 32z" fill="#cc0000"/>
+        <polygon points="36,32 62,45 36,58" fill="#cc0000"/>
+      </svg>
+    </div>
+  </div>
+</section>
+ 
+<!-- ===== REVIEWS ===== -->
+<section class="reviews-section">
+  <div class="reviews-inner">
+    <h2 class="section-title">Отзывы клиентов</h2>
+ 
+    <div style="position:relative;">
+      <div class="reviews-grid">
+        <!-- Review 1 -->
+        <div class="review-card">
+          <div class="review-header">
+            <div class="reviewer-avatar">
+              <!-- <img src="elena.jpg" alt="Елена"> -->
+              <div class="avatar-placeholder"> <img src="/Mask group.png" alt=""></div>
+            </div>
+            <div>
+              <div class="reviewer-name">Елена<br>Александровна</div>
+              <div class="stars">★★★★★</div>
+            </div>
+          </div>
+          <p class="review-text">Конструкторы Лего развивают мелкую моторику рук, способность к концентрации, мышление, ловкость, интеллект, и помогают ребятишкам раскрывать их творческий потенциал. Элементам конструктора Лего свойственны четкие геометрические формы, что помогает</p>
+          <div class="review-date">21.07.23</div>
+        </div>
+ 
+        <!-- Review 2 -->
+        <div class="review-card">
+          <div class="review-header">
+            <div class="reviewer-avatar">
+              <div class="avatar-placeholder"><img src="/Mask group.png" alt=""></div>
+            </div>
+            <div>
+              <div class="reviewer-name">Елена<br>Александровна</div>
+              <div class="stars">★★★★★</div>
+            </div>
+          </div>
+          <p class="review-text">Конструкторы Лего развивают мелкую моторику рук, способность к концентрации, мышление, ловкость, интеллект, и помогают ребятишкам раскрывать их творческий потенциал. Элементам конструктора Лего свойственны четкие геометрические формы, что помогает</p>
+          <div class="review-date">21.07.23</div>
+        </div>
+ 
+        <!-- Review 3 -->
+        <div class="review-card">
+          <div class="review-header">
+            <div class="reviewer-avatar">
+              <div class="avatar-placeholder"><img src="/Mask group.png" alt=""></div>
+            </div>
+            <div>
+              <div class="reviewer-name">Елена<br>Александровна</div>
+              <div class="stars">★★★★★</div>
+            </div>
+          </div>
+          <p class="review-text">Конструкторы Лего развивают мелкую моторику рук, способность к концентрации, мышление, ловкость, интеллект, и помогают ребятишкам раскрывать их творческий потенциал. Элементам конструктора Лего свойственны четкие геометрические формы, что помогает</p>
+          <div class="review-date">21.07.23</div>
+        </div>
+      </div>
+ 
+      <!-- Nav arrows -->
+      <button class="rev-arrow" style="position:absolute; left:-20px; top:50%; transform:translateY(-50%);">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="15 18 9 12 15 6"/></svg>
+      </button>
+      <button class="rev-arrow" style="position:absolute; right:-20px; top:50%; transform:translateY(-50%);">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="9 18 15 12 9 6"/></svg>
+      </button>
+    </div>
+  </div>
+</section>
+ 
+<!-- ===== ABOUT ===== -->
+<section class="about-section">
+  <div class="about-inner">
+    <h2 class="about-title">СТОЛ ПЛЮС</h2>
+    <p class="about-text">«Стол Плюс» — больше, чем мебельный магазин в Воронеже. Это семейное дело с 20-летней историей, 30 проверенными фабриками-партнёрами, большим каталогом мебели и собственным производством. У нас сплоченная команда профессионалов, преданных своей работе и заинтересованных в результате.</p>
+ 
+    <div class="features-grid">
+      <div class="feature-card">
+        <div class="feature-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="#e67e22" stroke-width="1.5">
+            <rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 7V5a2 2 0 00-2-2h-4a2 2 0 00-2 2v2"/><line x1="12" y1="12" x2="12" y2="16"/><line x1="10" y1="14" x2="14" y2="14"/>
+          </svg>
+        </div>
+        <div class="feature-label">Большой выбор<br>мебели</div>
+      </div>
+ 
+      <div class="feature-card">
+        <div class="feature-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="#2ecc71" stroke-width="1.5">
+            <path d="M14 9V5a3 3 0 00-3-3l-4 9v11h11.28a2 2 0 002-1.7l1.38-9a2 2 0 00-2-2.3z"/><path d="M7 22H4a2 2 0 01-2-2v-7a2 2 0 012-2h3"/>
+          </svg>
+        </div>
+        <div class="feature-label">Гарантия качества</div>
+      </div>
+ 
+      <div class="feature-card">
+        <div class="feature-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="#e74c3c" stroke-width="1.5">
+            <circle cx="12" cy="12" r="10"/><path d="M12 8v4l3 3"/>
+          </svg>
+        </div>
+        <div class="feature-label">Индивидуальный<br>подход</div>
+      </div>
+ 
+      <div class="feature-card">
+        <div class="feature-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="#3498db" stroke-width="1.5">
+            <circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/><line x1="8" y1="9" x2="8" y2="9.01"/>
+          </svg>
+        </div>
+        <div class="feature-label">Выгодные цены</div>
+      </div>
+    </div>
+  </div>
+</section>
+ 
+<!-- ===== FOOTER ===== -->
+<footer>
+  <div class="footer-inner">
+    <div>
+      <div class="footer-logo">
+        <div class="footer-logo-icon">
+          <!-- <img src="logo.png" alt="Стол Плюс"> -->
+          <div class="footer-logo-icon-placeholder">СП</div>
+        </div>
+        <div class="footer-logo-text">СТОЛ ПЛЮС</div>
+      </div>
+      <div class="footer-tagline">StolPlus — Компания по<br>производству продажи мебели</div>
+      <div class="footer-info-note">Информация на сайте исключительно для ознакомления</div>
+    </div>
+ 
+    <div class="footer-col">
+      <h4>Каталог</h4>
+      <ul>
+        <li><a href="#">Мебель из массива</a></li>
+        <li><a href="#">Столы</a></li>
+        <li><a href="#">Стулья</a></li>
+        <li><a href="#" class="bold">Консоли</a></li>
+        <li><a href="#">Кухонные уголки</a></li>
+        <li><a href="#">Кресла</a></li>
+        <li><a href="#">Интерьерные диваны</a></li>
+        <li><a href="#">Кровати</a></li>
+      </ul>
+    </div>
+ 
+    <div class="footer-col">
+      <h4>Помощь</h4>
+      <ul>
+        <li><a href="#">Мебель из массива</a></li>
+        <li><a href="#">Столы</a></li>
+        <li><a href="#">Стулья</a></li>
+        <li><a href="#" class="bold">Консоли</a></li>
+        <li><a href="#">Кухонные уголки</a></li>
+      </ul>
+    </div>
+ 
+    <div class="footer-col footer-contacts">
+      <h4>Контакты</h4>
+      <p>г.Воронеж Бульвар Победы 23б</p>
+      <p>+7 (961) 181-69-70</p>
+      <p><a href="mailto:stolplus@mail.ru">mailto:stolplus@mail.ru</a></p>
+      <p>Время работы: 10:00-21:00</p>
+    </div>
+  </div>
+</footer>
+ 
+
+ 
+</body>
+</html>
